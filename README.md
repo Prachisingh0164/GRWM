@@ -1,5 +1,5 @@
 # ✨ GRWM — Get README With Me
-<img width="889" height="671" alt="Screenshot 2026-05-19 120710" src="https://github.com/user-attachments/assets/d23b900d-9c0e-4ea1-944f-3467a3474044" />
+<img width="951" height="595" alt="Screenshot 2026-05-19 194130" src="https://github.com/user-attachments/assets/f83cb740-6395-4530-b3e0-ecb92eeb28fe" />
 
 > AI-powered GitHub profile README generator using multi-agent architecture.
 
