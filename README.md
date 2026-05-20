@@ -1,4 +1,4 @@
-# 📋 GRWM — Get README With Me
+# ✨ GRWM — Get README With Me
 
 > AI-powered GitHub profile README generator using multi-agent architecture.
 
