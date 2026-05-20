@@ -2,8 +2,6 @@
 
 > AI-powered GitHub profile README generator using multi-agent architecture.
 
-![GRWM Screenshot](https://getreadmewithme.vercel.app/og-image.png)
-
 ## 🤖 How It Works
 
 1. Enter any public GitHub username
@@ -203,4 +201,4 @@ MIT License — feel free to fork and customize!
 
 ---
 
-Made with ❤️ by [Prachi Singh](https://github.com/Param302) · Live at [getreadmewithme.vercel.app](https://getreadmewithme.vercel.app)
+Made with ❤️ by [Prachi Singh](https://github.com/Param302) 
