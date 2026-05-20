@@ -1,0 +1,26 @@
+# Node
+node_modules/
+.next/
+out/
+dist/
+build/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.uv/
+*.egg-info/
+dist/
+.pytest_cache/
+
+# Env files
+.env
+.env.local
+.env.production
+
+# Misc
+.DS_Store
+*.log
+.vercel
